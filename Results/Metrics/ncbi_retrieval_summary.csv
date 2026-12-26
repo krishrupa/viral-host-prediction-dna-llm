@@ -1,0 +1,2 @@
+requested_accessions,already_cached,new_accessions_processed,retrieved_accessions,unresolved_accessions,retrieval_rate_percent,initial_batch_size,max_retries,recursive_splitting,individual_fallback,requests_attempted,failed_requests,split_batches,partial_batches
+5237,3020,2217,5237,0,100.0,20,5,True,True,905,0,397,815

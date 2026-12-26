@@ -1,0 +1,11 @@
+Accession leakage check: PASS
+Sequence leakage check: PASS
+Record conservation check: PASS
+train host-class coverage: PASS
+validation host-class coverage: PASS
+test host-class coverage: PASS
+train virus representation: PASS
+validation virus representation: PASS
+test virus representation: PASS
+
+OVERALL LEAKAGE STATUS: PASS

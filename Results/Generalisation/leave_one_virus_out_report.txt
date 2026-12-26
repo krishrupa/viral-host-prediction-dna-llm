@@ -1,0 +1,36 @@
+COMP702 Stage 10 - Leave-One-Virus-Out Generalisation
+========================================================================
+
+Evaluation boundary
+-------------------
+Only Train + Validation embeddings were used for this analysis.
+The official Stage 09 TEST set was completely excluded.
+
+Development records: 3891
+Virus taxa evaluated: 14
+
+Host classes:
+  aves: 1886
+  mammalia: 2005
+
+Encoding:
+  aves = 0
+  mammalia = 1 (positive class for ROC-AUC)
+
+Models:
+  MajorityBaseline
+  LogisticRegression
+  LinearSVM
+  RandomForest
+
+Mean leave-one-virus-out performance:
+------------------------------------------------------------------------
+             Model  Accuracy_mean  Accuracy_std  BalancedAccuracy_mean  BalancedAccuracy_std  MacroPrecision_mean  MacroPrecision_std  MacroRecall_mean  MacroRecall_std  MacroF1_mean  MacroF1_std  ROC_AUC_mean  ROC_AUC_std
+  MajorityBaseline       0.509143      0.165906               0.500000              0.000000             0.254572            0.082953          0.500000         0.000000      0.329803     0.074422           NaN          NaN
+LogisticRegression       0.528693      0.128685               0.528984              0.136206             0.530067            0.121184          0.528984         0.136206      0.513544     0.131098      0.541148     0.168635
+         LinearSVM       0.535625      0.131481               0.534460              0.135259             0.534658            0.122666          0.534460         0.135259      0.519001     0.132770      0.537361     0.169309
+      RandomForest       0.559786      0.132134               0.581229              0.126944             0.607448            0.114319          0.581229         0.126944      0.521650     0.157166      0.625778     0.161670
+
+Interpretation note:
+Leave-one-virus-out evaluation tests generalisation of the frozen genomic representations to a virus taxon that is absent from classifier training. Performance can therefore be lower than ordinary accession-level random-split evaluation.
+This analysis is intentionally reported separately from the official Stage 09 test evaluation.

@@ -1,0 +1,24 @@
+# Core pipeline dependencies.
+#
+# Versions are not pinned: the original runs predate this repository and no
+# lockfile was captured. The floors below reflect the minimum versions the code
+# requires. To pin to a known-good environment, activate your virtualenv and run
+#   pip freeze > requirements.lock.txt
+#
+# Python 3.12 was used for the original experiments.
+
+numpy
+pandas
+scikit-learn
+matplotlib
+
+# Genomic language-model backbone (Stages 05, 07, 08, 11, 12).
+# transformers 4.34.0 is the floor stated by the Mistral-DNA model card.
+torch
+transformers>=4.34.0
+
+# Parameter-efficient fine-tuning (Stage 08).
+peft
+
+# NCBI/GenBank sequence retrieval (Stages 03, 11).
+biopython

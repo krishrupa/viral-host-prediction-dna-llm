@@ -1,0 +1,36 @@
+STAGE 04 - DATASET SPLITTING SUMMARY
+============================================================
+Timestamp: 2026-09-16 16:51:29.825728
+
+Stage 03 input records: 4,578
+Final candidate records: 4,578
+Unique accessions: 4,578
+Unique virus taxa: 14
+Unique host taxa: 406
+
+Splitting strategy: VirusNCBITaxID × HostClass stratified 70/15/15
+Random state: 42
+
+SPLIT SIZES
+----------------------------------------
+Train: 3,204
+Validation: 687
+Test: 687
+
+HOST CLASS COUNTS
+----------------------------------------
+train: total=3,204, aves=1,554, mammalia=1,650
+validation: total=687, aves=332, mammalia=355
+test: total=687, aves=333, mammalia=354
+
+LEAKAGE
+----------------------------------------
+NCBI accession overlap: 0
+Sequence hash overlap: 0
+
+FILES
+----------------------------------------
+<project_root>/Data/Splits/train.csv
+<project_root>/Data/Splits/validation.csv
+<project_root>/Data/Splits/test.csv
+<project_root>/Results/Metrics/stage04_virus_presence.csv

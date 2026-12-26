@@ -1,0 +1,88 @@
+FINAL MODEL EVALUATION REPORT
+========================================
+
+Common held-out test genomes: 687
+Classes: aves, mammalia
+Negative class: aves
+Positive class: mammalia
+Bootstrap replicates: 2000
+Confidence level: 95%
+
+MODEL PERFORMANCE
+----------------------------------------
+
+RandomForest
+  Accuracy: 0.8049 [0.7744 - 0.8341]
+  Balanced Accuracy: 0.8049 [0.7743 - 0.8335]
+  Macro Precision: 0.8048 [0.7743 - 0.8337]
+  Macro Recall: 0.8049 [0.7743 - 0.8335]
+  Macro F1: 0.8048 [0.7743 - 0.8335]
+  ROC-AUC: 0.8873 [0.8619 - 0.9108]
+
+LoRA
+  Accuracy: 0.7671 [0.7336 - 0.7977]
+  Balanced Accuracy: 0.7681 [0.7361 - 0.7993]
+  Macro Precision: 0.7686 [0.7372 - 0.7990]
+  Macro Recall: 0.7681 [0.7361 - 0.7993]
+  Macro F1: 0.7671 [0.7336 - 0.7976]
+  ROC-AUC: 0.8357 [0.8054 - 0.8646]
+
+LogisticRegression
+  Accuracy: 0.7176 [0.6827 - 0.7497]
+  Balanced Accuracy: 0.7184 [0.6837 - 0.7507]
+  Macro Precision: 0.7186 [0.6834 - 0.7504]
+  Macro Recall: 0.7184 [0.6837 - 0.7507]
+  Macro F1: 0.7176 [0.6823 - 0.7496]
+  ROC-AUC: 0.7776 [0.7412 - 0.8111]
+
+LinearSVM
+  Accuracy: 0.7147 [0.6798 - 0.7496]
+  Balanced Accuracy: 0.7151 [0.6805 - 0.7493]
+  Macro Precision: 0.7149 [0.6798 - 0.7490]
+  Macro Recall: 0.7151 [0.6805 - 0.7493]
+  Macro F1: 0.7147 [0.6797 - 0.7482]
+  ROC-AUC: 0.7684 [0.7327 - 0.8023]
+
+FullFineTuning
+  Accuracy: 0.6783 [0.6419 - 0.7118]
+  Balanced Accuracy: 0.6768 [0.6399 - 0.7106]
+  Macro Precision: 0.6788 [0.6413 - 0.7129]
+  Macro Recall: 0.6768 [0.6399 - 0.7106]
+  Macro F1: 0.6767 [0.6398 - 0.7102]
+  ROC-AUC: 0.7535 [0.7160 - 0.7895]
+
+MajorityBaseline
+  Accuracy: 0.5153 [0.4774 - 0.5517]
+  Balanced Accuracy: 0.5000 [0.5000 - 0.5000]
+  Macro Precision: 0.2576 [0.2387 - 0.2759]
+  Macro Recall: 0.5000 [0.5000 - 0.5000]
+  Macro F1: 0.3401 [0.3232 - 0.3555]
+  ROC-AUC: NA
+
+
+PAIRWISE MCNEMAR TESTS
+----------------------------------------
+MajorityBaseline vs LogisticRegression: p=1.38057e-13
+MajorityBaseline vs LinearSVM: p=1.38164e-13
+MajorityBaseline vs RandomForest: p=5.20526e-29
+MajorityBaseline vs FullFineTuning: p=1.39209e-10
+MajorityBaseline vs LoRA: p=2.52361e-20
+LogisticRegression vs LinearSVM: p=0.902159
+LogisticRegression vs RandomForest: p=2.77451e-06
+LogisticRegression vs FullFineTuning: p=0.0691221
+LogisticRegression vs LoRA: p=0.00930969
+LinearSVM vs RandomForest: p=1.05256e-06
+LinearSVM vs FullFineTuning: p=0.0854116
+LinearSVM vs LoRA: p=0.00642306
+RandomForest vs FullFineTuning: p=9.45172e-12
+RandomForest vs LoRA: p=0.0157493
+FullFineTuning vs LoRA: p=1.72039e-06
+
+
+METHODOLOGICAL NOTES
+----------------------------------------
+All six models were evaluated on the same aligned held-out test genomes.
+Biological HostClass labels were used for final comparison to harmonise differences between model-specific numeric labels and the canonical aves/mammalia classes.
+Bootstrap confidence intervals were calculated by resampling complete test genomes with replacement.
+Exact two-sided McNemar tests compare paired prediction correctness between models on the same test genomes.
+No model training or hyperparameter optimisation was performed in Stage 09.

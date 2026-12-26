@@ -1,0 +1,4 @@
+split,genomes,median_tokens,max_tokens,median_chunks,max_chunks
+test,687,407.0,2446,1.0,5
+train,3204,405.0,2949,1.0,6
+validation,687,399.0,2471,1.0,5

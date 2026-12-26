@@ -1,0 +1,7 @@
+Stage,Records,RemovedFromPreviousStage
+Stage 02 prepared dataset,5237,0
+Valid accession,5237,0
+Sequence successfully retrieved,5237,0
+Passed sequence QC,5157,80
+Unique exact sequences,4578,143
+Final retained records,4578,0

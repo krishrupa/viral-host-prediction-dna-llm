@@ -1,0 +1,4 @@
+Split,Records,EmbeddingDimension,Aves,Mammalia,UniqueAccessions,UniqueSequences,MedianTokenCount,MaxTokenCount,MedianNumChunks,MaxNumChunks,AllFinite,NoZeroRows,TimeMinutes
+train,1008,768,528,480,1008,1008,1470.5,2446,3.0,5,True,True,0.30313268502553303
+validation,216,768,113,103,216,216,792.0,2522,2.0,5,True,True,0.06152552366256714
+test,216,768,114,102,216,216,912.0,2445,2.0,5,True,True,0.0629968245824178

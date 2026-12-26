@@ -1,0 +1,22 @@
+STAGE 02 - DATA PREPARATION SUMMARY
+====================================
+
+Study host classes:
+  mammalia
+  aves
+
+Minimum sequences/class: 20
+Minimum host taxa/class: 3
+Minimum balance ratio: 0.3
+Maximum records per virus-host-class: 500
+Random state: 42
+
+Selected virus taxa: 11
+Final records: 3,634
+Unique accessions: 3,634
+Unique virus taxa: 11
+Unique host taxa: 442
+
+Host-class counts:
+  aves: 1,795
+  mammalia: 1,839

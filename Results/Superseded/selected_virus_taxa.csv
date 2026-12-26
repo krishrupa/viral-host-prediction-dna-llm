@@ -1,0 +1,12 @@
+VirusNCBITaxID,VirusScientificName,aves,mammalia,TotalSequences,MinClassSequences,MaxClassSequences,BalanceRatio,MammaliaHostTaxa,AvesHostTaxa,SufficientSequenceSupport,SufficientHostDiversity,BalancedEnough,Selected,GenericVirusName
+1955153.0,picornavirales sp.,66,76,142,66,76,0.868421052631579,37,42,True,True,True,True,False
+2585031.0,riboviria sp.,119,98,217,98,119,0.8235294117647058,39,63,True,True,True,True,False
+11082.0,orthoflavivirus nilense,273,181,454,181,273,0.663003663003663,9,39,True,True,True,True,False
+2585114.0,astroviridae sp.,22,37,59,22,37,0.5945945945945946,21,10,True,True,True,True,False
+3426299.0,alphavirus eastern,86,161,247,86,161,0.5341614906832298,12,46,True,True,True,True,False
+1530251.0,picornaviridae sp.,49,94,143,49,94,0.5212765957446809,49,41,True,True,True,True,False
+3048448.0,orthoflavivirus nilense,1416,646,2062,646,1416,0.4562146892655367,29,183,True,True,True,True,False
+12455.0,borna disease virus,38,90,128,38,90,0.4222222222222222,16,21,True,True,True,True,False
+2844800.0,gyrovirus galga1,121,48,169,48,121,0.39669421487603307,9,6,True,True,True,True,False
+1955172.0,totiviridae sp.,21,54,75,21,54,0.3888888888888889,26,18,True,True,True,True,False
+2955291.0,alphainfluenzavirus influenzae,31094,83826,114920,31094,83826,0.3709350320902822,98,512,True,True,True,True,False

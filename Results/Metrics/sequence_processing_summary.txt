@@ -1,0 +1,33 @@
+STAGE 03 - SEQUENCE PROCESSING SUMMARY
+======================================================================
+Run time: 2026-09-16T16:39:07.196550
+
+FILTER COUNTS
+Stage 02 prepared records: 5,237
+Valid accession records: 5,237
+Records with retrieved sequence: 5,237
+Passed sequence QC: 5,157
+Exact duplicate sequences removed: 143
+Final retained records: 4,578
+
+FINAL DATASET
+Unique accessions: 4,578
+Unique sequences: 4,578
+Unique virus taxa: 14
+Unique host taxa: 406
+
+HOST CLASS COUNTS
+aves: 2,219
+mammalia: 2,359
+
+SEQUENCE QC RULES
+Minimum length: 100
+Maximum length: 1000000
+Maximum ambiguous fraction: 0.02
+Allowed bases: A,C,G,T,N + IUPAC ambiguity codes
+
+NCBI RETRIEVAL
+Batch size: 20
+Maximum retries: 5
+Recursive batch splitting: enabled
+Individual accession fallback: enabled

@@ -1,0 +1,2 @@
+model_a,model_b,b_mean_correct_max_incorrect,c_mean_incorrect_max_correct,discordant_pairs,mcnemar_statistic,p_value,test,note
+mean,max,24,23,47,0.02127659574468085,1.0,Exact two-sided McNemar,Single pre-specified mean-vs-max comparison; no multiple-comparison correction required.

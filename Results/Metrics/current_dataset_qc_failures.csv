@@ -1,0 +1,12 @@
+SequenceRecordID,AssocID,NCBIAccession,VirusNCBITaxID,VirusScientificName,HostNCBITaxID,HostClass,SequenceLength,QCFailureReason
+475,805110,258590570,12455.0,borna disease virus,57247.0,aves,1584,too_many_ambiguous_bases
+476,805111,258590581,12455.0,borna disease virus,57247.0,aves,1584,too_many_ambiguous_bases
+477,80565,258590587,12455.0,borna disease virus,176024.0,aves,1584,too_many_ambiguous_bases
+478,20775,258590593,12455.0,borna disease virus,178883.0,aves,1584,too_many_ambiguous_bases
+479,80566,258590605,12455.0,borna disease virus,176024.0,aves,1584,too_many_ambiguous_bases
+480,805112,258590611,12455.0,borna disease virus,57247.0,aves,1584,too_many_ambiguous_bases
+481,805113,258590616,12455.0,borna disease virus,57247.0,aves,1584,too_many_ambiguous_bases
+483,805115,258590625,12455.0,borna disease virus,57247.0,aves,1584,too_many_ambiguous_bases
+486,49207,258590639,12455.0,borna disease virus,136504.0,aves,1584,too_many_ambiguous_bases
+487,79456,258590645,12455.0,borna disease virus,51904.0,aves,1584,too_many_ambiguous_bases
+488,49208,258590651,12455.0,borna disease virus,136504.0,aves,1584,too_many_ambiguous_bases

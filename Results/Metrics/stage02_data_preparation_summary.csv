@@ -1,0 +1,17 @@
+Stage,Count
+Raw VIRION association rows,883890
+Raw accession mapping rows,883890
+Rows after accession integration,883890
+Rows after biological filtering,118584
+Virus taxa evaluated,8229
+Virus taxa selected,14
+Accession references after expansion,13753947
+Sequence records after expansion,1520183
+Duplicate NCBI identifiers removed,2
+Final sequence records,5237
+Final unique NCBI identifiers,5237
+Final virus taxa,14
+Final host taxa,422
+Final Aves sequences,2520
+Final Mammalia sequences,2717
+Host taxonomy conflict IDs,0

@@ -1,0 +1,95 @@
+2026-09-16 23:01:05,220 | INFO | ======================================================================
+2026-09-16 23:01:05,221 | INFO | STAGE 12 — STRICT WHOLE-GENOME POOLING ABLATION
+2026-09-16 23:01:05,221 | INFO | ======================================================================
+2026-09-16 23:01:05,221 | INFO | Project root: <project_root>
+2026-09-16 23:01:05,252 | INFO | Train: 3204
+2026-09-16 23:01:05,252 | INFO | Validation: 687
+2026-09-16 23:01:05,252 | INFO | Test: 687
+2026-09-16 23:01:05,256 | INFO | Accession leakage check: PASS
+2026-09-16 23:01:05,256 | INFO | Loading FASTA...
+2026-09-16 23:01:05,304 | INFO | FASTA sequences: 4578
+2026-09-16 23:01:05,392 | INFO | FASTA/metadata integrity check: PASS
+2026-09-16 23:01:05,393 | INFO | Loading tokenizer...
+2026-09-16 23:01:05,534 | INFO | HTTP Request: HEAD https://huggingface.co/RaphaelMourad/Mistral-DNA-v1-422M-hg38/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-09-16 23:01:05,539 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/RaphaelMourad/Mistral-DNA-v1-422M-hg38/511be50b9ca8c605bbb68496fc0c4c31e780f4bc/config.json "HTTP/1.1 200 OK"
+2026-09-16 23:01:05,641 | INFO | HTTP Request: HEAD https://huggingface.co/RaphaelMourad/Mistral-DNA-v1-422M-hg38/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-09-16 23:01:05,647 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/RaphaelMourad/Mistral-DNA-v1-422M-hg38/511be50b9ca8c605bbb68496fc0c4c31e780f4bc/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-09-16 23:01:05,740 | INFO | HTTP Request: HEAD https://huggingface.co/RaphaelMourad/Mistral-DNA-v1-422M-hg38/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-09-16 23:01:05,746 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/RaphaelMourad/Mistral-DNA-v1-422M-hg38/511be50b9ca8c605bbb68496fc0c4c31e780f4bc/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-09-16 23:01:05,841 | INFO | HTTP Request: GET https://huggingface.co/api/models/RaphaelMourad/Mistral-DNA-v1-422M-hg38/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-09-16 23:01:05,961 | INFO | HTTP Request: GET https://huggingface.co/api/models/RaphaelMourad/Mistral-DNA-v1-422M-hg38/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-09-16 23:01:05,975 | INFO | Loading frozen Mistral-DNA model...
+2026-09-16 23:01:06,067 | INFO | HTTP Request: HEAD https://huggingface.co/RaphaelMourad/Mistral-DNA-v1-422M-hg38/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-09-16 23:01:06,073 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/RaphaelMourad/Mistral-DNA-v1-422M-hg38/511be50b9ca8c605bbb68496fc0c4c31e780f4bc/config.json "HTTP/1.1 200 OK"
+2026-09-16 23:01:06,562 | INFO | HTTP Request: HEAD https://huggingface.co/RaphaelMourad/Mistral-DNA-v1-422M-hg38/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-09-16 23:01:06,568 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/RaphaelMourad/Mistral-DNA-v1-422M-hg38/511be50b9ca8c605bbb68496fc0c4c31e780f4bc/config.json "HTTP/1.1 200 OK"
+2026-09-16 23:01:31,349 | INFO | Model: RaphaelMourad/Mistral-DNA-v1-422M-hg38
+2026-09-16 23:01:31,349 | INFO | Device: cuda
+2026-09-16 23:01:31,350 | INFO | Maximum model positions: 512
+2026-09-16 23:01:31,350 | INFO | Chunk length: 510
+2026-09-16 23:01:31,350 | INFO | Embedding dimension: 768
+2026-09-16 23:01:31,350 | INFO | Frozen backbone: TRUE
+2026-09-16 23:01:31,350 | INFO | GPU: NVIDIA L4
+2026-09-16 23:01:31,356 | INFO | Generating chunk representations...
+2026-09-16 23:01:34,335 | INFO | Processed 100/4578 genomes
+2026-09-16 23:01:36,526 | INFO | Processed 200/4578 genomes
+2026-09-16 23:01:38,611 | INFO | Processed 300/4578 genomes
+2026-09-16 23:01:41,113 | INFO | Processed 400/4578 genomes
+2026-09-16 23:01:43,745 | INFO | Processed 500/4578 genomes
+2026-09-16 23:01:46,224 | INFO | Processed 600/4578 genomes
+2026-09-16 23:01:48,654 | INFO | Processed 700/4578 genomes
+2026-09-16 23:01:50,789 | INFO | Processed 800/4578 genomes
+2026-09-16 23:01:52,975 | INFO | Processed 900/4578 genomes
+2026-09-16 23:01:55,378 | INFO | Processed 1000/4578 genomes
+2026-09-16 23:01:57,433 | INFO | Processed 1100/4578 genomes
+2026-09-16 23:01:59,833 | INFO | Processed 1200/4578 genomes
+2026-09-16 23:02:02,258 | INFO | Processed 1300/4578 genomes
+2026-09-16 23:02:04,858 | INFO | Processed 1400/4578 genomes
+2026-09-16 23:02:07,322 | INFO | Processed 1500/4578 genomes
+2026-09-16 23:02:09,548 | INFO | Processed 1600/4578 genomes
+2026-09-16 23:02:12,041 | INFO | Processed 1700/4578 genomes
+2026-09-16 23:02:14,563 | INFO | Processed 1800/4578 genomes
+2026-09-16 23:02:16,716 | INFO | Processed 1900/4578 genomes
+2026-09-16 23:02:18,833 | INFO | Processed 2000/4578 genomes
+2026-09-16 23:02:21,048 | INFO | Processed 2100/4578 genomes
+2026-09-16 23:02:23,387 | INFO | Processed 2200/4578 genomes
+2026-09-16 23:02:25,553 | INFO | Processed 2300/4578 genomes
+2026-09-16 23:02:28,225 | INFO | Processed 2400/4578 genomes
+2026-09-16 23:02:30,542 | INFO | Processed 2500/4578 genomes
+2026-09-16 23:02:32,728 | INFO | Processed 2600/4578 genomes
+2026-09-16 23:02:35,014 | INFO | Processed 2700/4578 genomes
+2026-09-16 23:02:37,274 | INFO | Processed 2800/4578 genomes
+2026-09-16 23:02:39,131 | INFO | Processed 2900/4578 genomes
+2026-09-16 23:02:41,342 | INFO | Processed 3000/4578 genomes
+2026-09-16 23:02:43,449 | INFO | Processed 3100/4578 genomes
+2026-09-16 23:02:45,919 | INFO | Processed 3200/4578 genomes
+2026-09-16 23:02:48,122 | INFO | Processed 3300/4578 genomes
+2026-09-16 23:02:50,491 | INFO | Processed 3400/4578 genomes
+2026-09-16 23:02:52,879 | INFO | Processed 3500/4578 genomes
+2026-09-16 23:02:55,004 | INFO | Processed 3600/4578 genomes
+2026-09-16 23:02:57,039 | INFO | Processed 3700/4578 genomes
+2026-09-16 23:02:59,362 | INFO | Processed 3800/4578 genomes
+2026-09-16 23:03:01,557 | INFO | Processed 3900/4578 genomes
+2026-09-16 23:03:03,784 | INFO | Processed 4000/4578 genomes
+2026-09-16 23:03:06,075 | INFO | Processed 4100/4578 genomes
+2026-09-16 23:03:08,396 | INFO | Processed 4200/4578 genomes
+2026-09-16 23:03:10,753 | INFO | Processed 4300/4578 genomes
+2026-09-16 23:03:13,155 | INFO | Processed 4400/4578 genomes
+2026-09-16 23:03:15,392 | INFO | Processed 4500/4578 genomes
+2026-09-16 23:03:17,208 | INFO | Processed 4578/4578 genomes
+2026-09-16 23:03:17,234 | INFO | Building MEAN genome-level embeddings...
+2026-09-16 23:03:17,333 | INFO | Building MAX genome-level embeddings...
+2026-09-16 23:03:17,405 | INFO | Evaluating mean pooling on validation...
+2026-09-16 23:03:20,716 | INFO | Evaluating max pooling on validation...
+2026-09-16 23:03:24,019 | INFO | Selected pooling from validation only: MAX
+2026-09-16 23:03:24,019 | INFO | Test set was NOT used for pooling selection.
+2026-09-16 23:03:24,019 | INFO | Evaluating mean pooling on test...
+2026-09-16 23:03:27,324 | INFO | Evaluating max pooling on test...
+2026-09-16 23:03:41,430 | INFO | ======================================================================
+2026-09-16 23:03:41,430 | INFO | STRICT POOLING ABLATION COMPLETE
+2026-09-16 23:03:41,430 | INFO | ======================================================================
+2026-09-16 23:03:41,430 | INFO | Selected pooling from validation: MAX
+2026-09-16 23:03:41,430 | INFO | Test set remained untouched for selection: TRUE
+2026-09-16 23:03:41,430 | INFO | Results directory: <project_root>/Results/Ablation
+2026-09-16 23:03:41,430 | INFO | Main experiment results were NOT overwritten.
+2026-09-16 23:03:41,430 | INFO | Runtime: 2.60 minutes

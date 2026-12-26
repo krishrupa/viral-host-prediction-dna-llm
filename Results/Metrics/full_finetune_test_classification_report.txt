@@ -1,0 +1,12 @@
+FULL MISTRAL-DNA FINE-TUNING
+TEST CLASSIFICATION REPORT
+============================================================
+
+              precision    recall  f1-score   support
+
+        aves     0.6830    0.6276    0.6541       333
+    mammalia     0.6745    0.7260    0.6993       354
+
+    accuracy                         0.6783       687
+   macro avg     0.6788    0.6768    0.6767       687
+weighted avg     0.6786    0.6783    0.6774       687

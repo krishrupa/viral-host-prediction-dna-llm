@@ -1,0 +1,55 @@
+# ---- Data: never commit. See Data/README.md for how to obtain the inputs.
+Data/*
+!Data/.gitkeep
+!Data/README.md
+
+# ---- Model artefacts and large binaries
+Models/
+Predictions/
+*.npy
+*.npz
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.fasta
+*.fa
+*.csv.gz
+*.gz
+
+# ---- Logs
+Logs/
+*.log
+!Results/Ablation/pooling_ablation.log
+
+# ---- Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ---- Secrets and local configuration
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+
+# ---- Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

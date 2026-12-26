@@ -1,0 +1,60 @@
+STAGE 12 — STRICT WHOLE-GENOME POOLING ABLATION
+======================================================================
+
+Purpose:
+Controlled comparison of deterministic mean and max pooling.
+
+Experimental controls:
+Backbone: RaphaelMourad/Mistral-DNA-v1-422M-hg38
+Backbone frozen: TRUE
+Maximum model positions: 512
+Chunk length: 510
+Within-chunk pooling: masked mean
+Genome-level strategies: mean, max
+Classifier: Random Forest
+Random seed: 42
+RF trees: 500
+RF max_features: sqrt
+RF class_weight: balanced
+Trainable pooling parameters: 0
+Supervised attention: NOT USED
+
+Split sizes:
+  train: 3204
+  validation: 687
+  test: 687
+
+Validation results:
+  MEAN:
+    Balanced accuracy: 0.8230
+    Macro F1:          0.8234
+    ROC-AUC:            0.8933
+  MAX:
+    Balanced accuracy: 0.8277
+    Macro F1:          0.8279
+    ROC-AUC:            0.9040
+
+Selected pooling: MAX
+Selection boundary: validation only
+Official test set used for selection: NO
+
+Test results:
+  MEAN:
+    Accuracy:           0.8093
+    Balanced accuracy:  0.8089
+    Macro precision:    0.8093
+    Macro recall:       0.8089
+    Macro F1:            0.8090
+    ROC-AUC:             0.8836
+  MAX:
+    Accuracy:           0.8079
+    Balanced accuracy:  0.8074
+    Macro precision:    0.8078
+    Macro recall:       0.8074
+    Macro F1:            0.8076
+    ROC-AUC:             0.8883
+
+Interpretation boundary:
+Mean and max differ only in deterministic genome-level pooling.
+No supervised pooling parameters are introduced.
+The official test set remains held out until after validation-based selection.

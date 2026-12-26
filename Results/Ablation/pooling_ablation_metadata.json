@@ -1,0 +1,30 @@
+{
+  "stage": 12,
+  "experiment": "strict_mean_vs_max_pooling_ablation",
+  "model": "RaphaelMourad/Mistral-DNA-v1-422M-hg38",
+  "embedding_dimension": 768,
+  "max_position_embeddings": 512,
+  "chunk_length": 510,
+  "within_chunk_pooling": "masked_mean",
+  "genome_level_pooling": [
+    "mean",
+    "max"
+  ],
+  "backbone_frozen": true,
+  "classifier": "RandomForest",
+  "random_seed": 42,
+  "rf_trees": 500,
+  "rf_max_features": "sqrt",
+  "rf_class_weight": "balanced",
+  "validation_used_for_selection": true,
+  "test_used_for_selection": false,
+  "supervised_attention_used": false,
+  "trainable_pooling_parameters": 0,
+  "selected_pooling": "max",
+  "split_sizes": {
+    "train": 3204,
+    "validation": 687,
+    "test": 687
+  },
+  "chunk_count_max": 6
+}
